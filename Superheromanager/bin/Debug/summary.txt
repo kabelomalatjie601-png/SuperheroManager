@@ -1,0 +1,4 @@
+Total Superheroes: 1
+Average Age: 19,00
+Average Score: 89,00
+Heroes per Rank: S(1), A(0), B(0), C(0)

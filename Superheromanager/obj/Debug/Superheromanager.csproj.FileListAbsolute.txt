@@ -1,0 +1,11 @@
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\obj\Debug\Superheromanager.csproj.AssemblyReference.cache
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\obj\Debug\SuperheroManager.Form1.resources
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\obj\Debug\Superheromanager.Properties.Resources.resources
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\obj\Debug\Superheromanager.csproj.GenerateResource.cache
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\obj\Debug\Superheromanager.csproj.CoreCompileInputs.cache
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\bin\Debug\Superheromanager.exe.config
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\bin\Debug\Superheromanager.exe
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\bin\Debug\Superheromanager.pdb
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\obj\Debug\Superheromanager.exe
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\obj\Debug\Superheromanager.pdb
+C:\Users\harmv\source\repos\Superheromanager\Superheromanager\obj\Debug\Superheromanager.exe.config
